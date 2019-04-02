@@ -5,7 +5,7 @@ The package consists of the main library ```Blogger.php``` in it's ```libraries`
 
 Though you can load the model instead, it's advised to load the library as it has other features concerning your UI and as well, loads the model behind for you and perfectly manages it. You would find that the main library class is capable of calling all the functions of the model.
 
-# Overview #
+## Overview ##
 This library provides you the following functionalities.
 * An Editor to edit posts.
 * Save and Edit Posts.
@@ -15,5 +15,5 @@ This library provides you the following functionalities.
 * og:meta support for SEO.
 * Post Rendering
 
-# A Sample Blog Using the library #
+## A Sample Blog Using the library ##
  
