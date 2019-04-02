@@ -1,6 +1,19 @@
 # Introduction #
-This wiki will discuss in details, all that is needed to understand how to use this library to create blogs on your websites.
+This wiki will discuss in detail, all that is needed to understand how to use this library to create blogs on your websites.
 
 The package consists of the main library ```Blogger.php``` in it's ```libraries``` folder and a model ```BlogManager.php``` in its ```model``` folder which is responsible for carrying out database operations for the library.
 
 Though you can load the model instead, it's advised to load the library as it has other features concerning your UI and as well, loads the model behind for you and perfectly manages it. You would find that the main library class is capable of calling all the functions of the model.
+
+# Overview #
+This library provides you the following functionalities.
+* An Editor to edit posts.
+* Save and Edit Posts.
+* Retrieve posts by page and per-page count.
+* Retrieve posts by most read and per page count.
+* W3CSS support.
+* og:meta support for SEO.
+* Post Rendering
+
+# A Sample Blog Using the library #
+ 
