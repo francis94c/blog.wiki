@@ -16,4 +16,8 @@ This library provides you the following functionalities.
 * Post Rendering
 
 ## A Sample Blog Using the library ##
+Let's assume we have two controllers in our Code Igniter application. One for administrative purposes and the other for simply viewing the blog posts.
+* AdminController.php
+* BlogController.php
+ 
  
