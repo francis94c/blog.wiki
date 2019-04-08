@@ -20,4 +20,12 @@ Let's assume we have two controllers in our Code Igniter application. One for ad
 * AdminController.php
 * BlogController.php
  
- 
+The ```AdminController``` is responsible for creating, editing and publishing blog posts. This controller will have functions responsible for the aforementioned actions.
+
+```php
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+
+
+?>
+```
