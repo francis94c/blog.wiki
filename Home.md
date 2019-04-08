@@ -17,6 +17,7 @@ This library provides you the following functionalities.
 
 ## A Sample Blog Using the library ##
 Let's assume we have two controllers in our Code Igniter application. One for administrative purposes and the other for simply viewing the blog posts.
+* InstallBlog.php
 * AdminController.php
 * BlogController.php
  
@@ -26,6 +27,12 @@ The ```AdminController``` is responsible for creating, editing and publishing bl
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 
+class AdminController extends CI_Controller {
 
+  function createPost() {
+    $params = array("name" => "a_blog");
+    $this->load->splint("francis94c/blog", "+Blogger", $params, "blogger");
+  }
+}
 ?>
 ```
