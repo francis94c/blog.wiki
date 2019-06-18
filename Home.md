@@ -29,9 +29,12 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 
 class AdminController extends CI_Controller {
 
-  function createPost() {
+  function loadEditorForNewPost() {
+    // Load your normal View Header. Then...
     $params = array("name" => "a_blog");
     $this->load->splint("francis94c/blog", "+Blogger", $params, "blogger");
+    $this->blog->loadEditor();
+    // Load your normal footer here.
   }
 }
 ?>
