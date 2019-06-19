@@ -36,6 +36,14 @@ class AdminController extends CI_Controller {
     $this->blog->loadEditor();
     // Load your normal footer here.
   }
+
+  function loadEditorToEditPost($postId) {
+    // Load your normal View Header. Then...
+    $params = array("name" => "a_blog");
+    $this->load->splint("francis94c/blog", "+Blogger", $params, "blogger");
+    $this->blog->loadEditor($postId);
+    // Load your normal footer here.
+  }
 }
 ?>
 ```
